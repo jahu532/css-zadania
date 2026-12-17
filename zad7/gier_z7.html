@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+	<meta charset="utf-8">
+	<title>Giergielewicz Z7_html</title>
+	<!-- Jan Giergielewicz, 17.12.2026 -->
+	<style>
+		p, td { font-family: Arial, Helvetica, sans-serif; }
+	</style>
+</head>
+<body>
+<h2><u>Opis: styl lokalny, liniowy, linijkowy</u></h2>
+<ol>
+	<li><h1>Na co pozwala styl lokalny, który element będzie formatowany z użyciem stylu lokalnego?</h1>
+	<p>Styl lokalny (styl wpisany, liniowy, linijkowy) pozwala na nadanie formatowania <b>konkretnemu
+	pojedynczemu elementowi</b> strony. Jest wstawiany w tej samej linii, w której znajduje się element
+	formatowany. O tym, który to będzie element, decyduje słowo kluczowe <b>"selektor"</b>.
+	Styl wpisany nie ma wpływu na pozostałe znaczniki.</p></li>
+
+	<li><h1>Składnia teoretyczna</h1>
+	<table border="2" cellpadding="10"><tr><td>
+	&lt;selektor&nbsp;style="cecha1:&nbsp;wartość1;&nbsp;cecha2:&nbsp;wartość2..."&gt;...&lt;/selektor&gt;
+	<br><br>lub inaczej<br><br>
+	&lt;selektor&nbsp;style="nasze&nbsp;style"&gt;treść&nbsp;bloku&lt;/selektor&gt;
+	<br><br>Przykład:<br><br>
+	&lt;p&nbsp;style="color:&nbsp;red"&gt;To&nbsp;jest&nbsp;kolor&nbsp;tekstu&nbsp;na&nbsp;czerwono&lt;/p&gt;
+	</td></tr></table></li>
+
+	<li><h1>Co może być selektorem?</h1>
+	<p>Selektorem może być praktycznie <b>dowolny znacznik</b>, np. <b>p</b> (akapit), <b>h1</b> (nagłówek),
+	<b>td</b> (komórka tabeli) i inne. To właśnie elementom znajdującym się pomiędzy tymi znacznikami
+	nadajemy atrybuty formatowania.</p></li>
+
+	<li><h1>Co wpisujemy jako "cechę"? Jakie jest znaczenie średników?</h1>
+	<p>Jako <b>"cecha"</b> (inaczej własność bądź właściwość, ang. <i>property</i>) należy wpisać, o jakie
+	konkretnie atrybuty formatowania nam chodzi (np. kolor tekstu - <b>color</b>).<br>
+	Jednemu selektorowi możemy nadać kilka atrybutów (cech) - są one wtedy <b>rozdzielone średnikami</b>.</p></li>
+
+	<li><h1>Co wpisujemy jako "wartość" (w deklaracji stylu)?</h1>
+	<p>Jako <b>"wartość"</b> (ang. <i>value</i>) wpisujemy dokładną wartość atrybutu (np. dla koloru tekstu
+	będzie to: <b>red</b>, <b>blue</b> czy też <b>#31F4A5</b> itd.). Wartość zależy ściśle od cechy, po
+	której stoi w deklaracji.</p></li>
+</ol>
+</body>
+</html>
+<!-- Giergielewicz Z7_html -->
