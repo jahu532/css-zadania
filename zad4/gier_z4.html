@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+	<meta charset="utf-8">
+	<title>Giergielewicz Z4_html</title>
+	<!-- Jan Giergielewicz, 03.12.2026 -->
+</head>
+<body>
+<h2><u>Sposoby podłączania CSS do kodu strony WWW</u></h2>
+
+<table border="2" cellpadding="8" width="95%"><tr><td>
+<b><u>1) Zewnętrzny arkusz stylów</u></b> - polecenie <b>&lt;link&gt;</b> w sekcji <b>&lt;head&gt;</b>:<br>
+<textarea rows="3" cols="70" readonly>
+<head>
+	<link rel="Stylesheet" type="text/css" href="style.css" />
+</head></textarea>
+</td></tr></table>
+<br>
+
+<table border="2" cellpadding="8" width="95%"><tr><td>
+<b><u>2) Styl lokalny</u></b> (styl wpisany, liniowy, linijkowy, w linii) - atrybut <b>style</b> dopisany do wybranego elementu:<br>
+<textarea rows="1" cols="70" readonly>
+<selektor style="cecha1: wartość1; cecha2: wartość2...">...</selektor></textarea>
+</td></tr></table>
+<br>
+
+<table border="2" cellpadding="8" width="95%"><tr><td>
+<b><u>3) Wewnętrzny arkusz stylów</u></b> - znacznik <b>&lt;style&gt;</b> w sekcji <b>&lt;head&gt;</b>:<br>
+<textarea rows="6" cols="70" readonly>
+<head>
+<style type="text/css">
+selektor1 { cecha: wartość; cecha2: wartość2... }
+selektor2 { cecha: wartość; cecha2: wartość2... }
+</style>
+</head></textarea>
+</td></tr></table>
+<br>
+
+<table border="2" cellpadding="8" width="95%"><tr><td>
+<b><u>4) Alternatywny arkusz stylów</u></b> - kilka poleceń <b>&lt;link&gt;</b> z atrybutem <b>title</b>:<br>
+<textarea rows="5" cols="95" readonly>
+<head>
+	<link rel="Stylesheet" type="text/css" href="style.css" title="Nazwa domyślna" />
+	<link rel="Alternate stylesheet" type="text/css" href="style1.css" title="Nazwa 1" />
+	<link rel="Alternate stylesheet" type="text/css" href="style2.css" title="Nazwa 2" />
+</head></textarea>
+</td></tr></table>
+<br>
+
+<table border="2" cellpadding="8" width="95%"><tr><td>
+<b><u>5) Import arkusza stylów</u></b> - polecenie <b>@import</b> (musi być na początku arkusza):<br>
+<textarea rows="3" cols="70" readonly>
+<style type="text/css">
+	@import url(adres zewnętrznego arkusza stylów);
+</style></textarea>
+</td></tr></table>
+</body>
+</html>
+<!-- Giergielewicz Z4_html -->
