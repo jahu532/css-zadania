@@ -1,11 +1,9 @@
-/* Jan Giergielewicz, kl. 1kp, 10.12.2026 */
-/* nr 10: body - kolor 13 (navy), p - kolor 7 (purple) */
 body {
-	color: #000080;
-	font-size: 30pt;
+ color: #000080;
+ font-size: 30pt;
 }
 p {
-	color: #800080;
-	font-size: 20pt;
+ color: #800080;
+ font-size: 20pt;
 }
 /* Giergielewicz Z6_html */

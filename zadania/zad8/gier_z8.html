@@ -1,47 +1,32 @@
 <!DOCTYPE html>
-<html lang="pl-PL">
+<html>
 <head>
-	<meta charset="utf-8">
-	<title>Giergielewicz Z8_html</title>
-	<!-- Jan Giergielewicz, 17.12.2026 -->
-	<style>
-		p, td { font-family: Arial, Helvetica, sans-serif; }
-	</style>
+<meta charset="utf-8">
+<title>Giergielewicz Z8_html</title>
+<!-- Jan Giergielewicz, 17.12.2026 -->
+<style>
+p, td { font-family: Arial; }
+</style>
 </head>
 <body>
-<h2><u>Wewnętrzny arkusz stylów</u></h2>
 <ol>
-	<li><h1>Gdzie jest wstawiany?</h1>
-	<p>Wewnętrzny arkusz stylów wstawia się <b>zawsze w części nagłówkowej dokumentu</b> (pomiędzy
-	znacznikami <b>&lt;head&gt;</b> a <b>&lt;/head&gt;</b>), w znaczniku <b>&lt;style&gt;</b>. Można go
-	zastosować, gdy elementy, które pragniemy poddać formatowaniu, występują wielokrotnie na stronie
-	i wszystkim chcemy nadać takie same atrybuty (inne niż domyślne).</p></li>
-
-	<li><h1>Składnia teoretyczna</h1>
-	<table border="2" cellpadding="10"><tr><td>
-	&lt;head&gt;<br>
-	&nbsp;&nbsp;&nbsp;&nbsp;(...)<br>
-	&nbsp;&nbsp;&nbsp;&nbsp;<b>&lt;style&nbsp;type="text/css"&gt;</b><br>
-	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>selektor1&nbsp;{&nbsp;cecha:&nbsp;wartość;&nbsp;cecha2:&nbsp;wartość2...&nbsp;}</b><br>
-	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>selektor2&nbsp;{&nbsp;cecha:&nbsp;wartość;&nbsp;cecha2:&nbsp;wartość2...&nbsp;}</b><br>
-	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(...)<br>
-	&nbsp;&nbsp;&nbsp;&nbsp;<b>&lt;/style&gt;</b><br>
-	&nbsp;&nbsp;&nbsp;&nbsp;(...)<br>
-	&lt;/head&gt;
-	</td></tr></table>
-	<p>Pogrubieniem zaznaczono elementy składowe wewnętrznego arkusza stylów. W miejsce kropek (...)
-	można wpisać dalsze polecenia.</p></li>
-
-	<li><h1>Jakie mogą być selektory?</h1>
-	<p>Selektorem może być praktycznie <b>dowolny znacznik</b>, np. <b>p</b> (akapit), <b>h1</b> (tytuł),
-	<b>td</b> (komórka tabeli) i inne. To właśnie elementom, które znajdują się w kodzie źródłowym
-	pomiędzy tymi znacznikami, nadajemy atrybuty formatowania opisane w arkuszu.</p></li>
-
-	<li><h1>Jakie mogą być cechy i wartości?</h1>
-	<p>Jako <b>"cecha"</b> należy wpisać, o jakie konkretnie atrybuty formatowania nam chodzi
-	(np. <b>color</b>, <b>font-size</b>, <b>background-color</b>). Jako <b>"wartość"</b> wpisujemy
-	dokładną wartość atrybutu (np. <b>red</b>, <b>20pt</b>, <b>#FFFF00</b>).<br>
-	Jednemu selektorowi możemy nadać kilka atrybutów (cech) - są one wtedy <b>rozdzielone średnikami</b>.</p></li>
+<li><h1>Gdzie jest wstawiany?</h1>
+<p>W nagłówku strony, między &lt;head&gt; a &lt;/head&gt;, w znaczniku &lt;style&gt;.
+Używamy go, gdy wiele elementów na stronie ma wyglądać tak samo.</p></li>
+<li><h1>Składnia teoretyczna</h1>
+<table border="1"><tr><td>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;style&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selektor1&nbsp;{&nbsp;cecha:&nbsp;wartość;&nbsp;cecha2:&nbsp;wartość2;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selektor2&nbsp;{&nbsp;cecha:&nbsp;wartość;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/style&gt;<br>
+&lt;/head&gt;
+</td></tr></table></li>
+<li><h1>Jakie mogą być selektory?</h1>
+<p>Prawie każdy znacznik, np. p, h1, td.</p></li>
+<li><h1>Jakie mogą być cechy i wartości?</h1>
+<p>Cecha to atrybut formatowania, np. color, font-size. Wartość to jej dokładne ustawienie,
+np. red, 20pt. Kilka cech oddzielamy średnikami.</p></li>
 </ol>
 </body>
 </html>

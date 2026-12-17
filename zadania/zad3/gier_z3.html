@@ -1,54 +1,34 @@
 <!DOCTYPE html>
-<html lang="pl-PL">
+<html>
 <head>
-	<meta charset="utf-8">
-	<title>Giergielewicz Z3_html</title>
-	<!-- Jan Giergielewicz, 03.12.2026 -->
+<meta charset="utf-8">
+<title>Giergielewicz Z3_html</title>
+<!-- Jan Giergielewicz, 03.12.2026 -->
 </head>
 <body>
-<h2>Cechy modyfikowania formatowania w HTML oraz CSS (tabela)</h2>
-<table border="1" cellpadding="6" width="95%">
+<h2>Cechy formatowania w HTML i CSS</h2>
+<table border="1">
+<tr><th>HTML</th><th>CSS</th></tr>
 <tr>
-	<th colspan="2">Cechy modyfikowania formatowania w:</th>
-</tr>
-<tr>
-	<th width="50%">w HTML</th>
-	<th width="50%">w CSS</th>
-</tr>
-<tr>
-	<td valign="top">modyfikacja wyglądu elementów strony jest bardzo żmudna (atrybuty i znaczniki które
-	za to odpowiadają, są porozrzucane w różnych miejscach kodu, mieszając się ze strukturą dokumentu).</td>
-	<td valign="top">rozdzielenie struktury i prezentacji dokumentów czyli: wszystkie polecenia dotyczące
-	formatowania można umieścić w jednym miejscu (tzw. arkuszu) i powiązać je z konkretnymi elementami,
-	wstawionymi za pomocą czystego (X)HTML. Taki sposób sprawia, że modyfikacja wyglądu stron może
-	przebiegać dużo sprawniej.</td>
+<td>zmiana wyglądu jest żmudna, bo atrybuty są porozrzucane po całym kodzie</td>
+<td>formatowanie jest w jednym miejscu (arkuszu), więc zmiana wyglądu jest szybka</td>
 </tr>
 </table>
-
 <h2>Nowe możliwości CSS</h2>
 <ol>
-	<li>Przestarzałe atrybuty i znaczniki, znajdujące się bezpośrednio w składni HTML, które dotyczą
-	formatowania (elementy zdeprecjonowane), będą stopniowo wycofywane przez producentów przeglądarek
-	internetowych, na rzecz rekomendowanych analogicznych deklaracji CSS.</li>
-	<li>Dokumenty pisane z wykorzystaniem arkuszy stylów są zwykle bardziej przejrzyste i krótsze.</li>
-	<li>Style pozwalają w łatwy sposób zarządzać całą serią dokumentów, poprzez stosowanie zewnętrznych
-	arkuszy stylów.</li>
-	<li>Dzięki możliwości stosowania klas selektorów, znacznie oszczędzamy sobie pisania. W jednym miejscu
-	określamy wszystkie atrybuty formatowania, odnoszące się do wielu elementów, które mają wyglądać tak
-	samo. Bezpośrednio przy elemencie wystarczy podać tylko nazwę klasy. Zmian dokonujemy tylko w jednym
-	miejscu, a wpływają one na wiele elementów jednocześnie.</li>
-	<li>Możliwość stosowania różnorodnych jednostek oraz sposobów definiowania kolorów.</li>
-	<li>Różne wartości pogrubienia czcionki (9 rodzajów).</li>
-	<li>Dodatkowe możliwości formatowania tekstu.</li>
-	<li>Efektowne filtry graficzne.</li>
-	<li>Dodatkowe możliwości określenia wyglądu dokumentów podczas ich drukowania.</li>
+<li>kod strony jest krótszy i bardziej przejrzysty</li>
+<li>jeden arkusz może formatować wiele stron</li>
+<li>klasy - formatowanie wpisujemy raz, a używamy wiele razy</li>
+<li>różne jednostki miar i sposoby zapisu kolorów</li>
+<li>9 rodzajów pogrubienia czcionki</li>
+<li>dodatkowe formatowanie tekstu</li>
+<li>wygląd strony podczas drukowania</li>
 </ol>
-
 <h2>Wady CSS</h2>
 <ol>
-	<li>złożona specyfikacja (składnia) nietolerująca żadnych błędów składniowych,</li>
-	<li>brak sygnalizacji błędów podczas wykonywania styli CSS oraz podczas ich realizacji,</li>
-	<li>błędne obsługiwanie CSS przez różne przeglądarki.</li>
+<li>składnia nie toleruje błędów</li>
+<li>brak informacji o błędach</li>
+<li>różne przeglądarki różnie wyświetlają CSS</li>
 </ol>
 </body>
 </html>
